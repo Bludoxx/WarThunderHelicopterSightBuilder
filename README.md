@@ -12,6 +12,12 @@ Updates and demonstrations are posted on
 ![Release](https://img.shields.io/badge/release-v1.5.2-2E7D32)
 ![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-555555)
 
+
+## Usage (Important!)
+
+This license applies to the software itself. You are allowed to use this tool while creating gameplay footage, streams, tutorials, or other media, including monetized content. This license does not grant permission to sell, rebrand, bundle, or redistribute this software as a commercial product(without my permission).
+
+
 ## Download
 
 Open the [latest release](https://github.com/Bludoxx/WarThunderHelicopterSightBuilder/releases/latest)
